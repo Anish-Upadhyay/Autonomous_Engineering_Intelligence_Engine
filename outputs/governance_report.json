@@ -1,0 +1,89 @@
+{
+  "run_timestamp": "2026-03-20T14:20:01.939413Z",
+  "elapsed_seconds": 46.71,
+  "phase1_anomalies": {
+    "cycle_time_total": {
+      "status": "MEDIUM",
+      "anomaly_count": 2,
+      "max_surprise": 0.714
+    },
+    "rework_time_hours": {
+      "status": "HIGH",
+      "anomaly_count": 0,
+      "max_surprise": 0.757
+    },
+    "review_time_hours": {
+      "status": "MEDIUM",
+      "anomaly_count": 4,
+      "max_surprise": 0.686
+    },
+    "change_failure": {
+      "status": "LOW",
+      "anomaly_count": 0,
+      "max_surprise": 0.701
+    }
+  },
+  "phase2_causal": {
+    "cycle_time_total": {
+      "theta": -0.1367,
+      "ci": [
+        -0.328,
+        0.0547
+      ],
+      "p_value": 0.1615,
+      "pct_change": -1.47,
+      "significant": false
+    },
+    "rework_time_hours": {
+      "theta": -0.0668,
+      "ci": [
+        -0.0913,
+        -0.0422
+      ],
+      "p_value": 0.0,
+      "pct_change": -39.16,
+      "significant": true
+    },
+    "review_time_hours": {
+      "theta": 0.9797,
+      "ci": [
+        0.933,
+        1.0265
+      ],
+      "p_value": 0.0,
+      "pct_change": 68.0,
+      "significant": true
+    },
+    "change_failure": {
+      "theta": 0.0166,
+      "ci": [
+        0.0099,
+        0.0233
+      ],
+      "p_value": 0.0,
+      "pct_change": 60.16,
+      "significant": true
+    }
+  },
+  "phase25_policy": {
+    "demo_risk_category": "High",
+    "demo_escalation": false,
+    "demo_action": "CAB approval required before deployment. Additional review of AI-generated logic recommended.",
+    "risk_distribution": {
+      "Low": 13538,
+      "Medium": 5873,
+      "High": 589
+    },
+    "policy_hash": "ed63f08ec85b"
+  },
+  "phase3_rca": {
+    "total_incidents": 1177,
+    "escalation_count": 1000,
+    "rollback_count": 87,
+    "mean_confidence": 0.2704,
+    "top_root_causes": {
+      "Unknown": 771,
+      "AI_Hallucination_Logic": 406
+    }
+  }
+}
